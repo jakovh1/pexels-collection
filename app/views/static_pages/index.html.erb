@@ -1,0 +1,8 @@
+<%= form_tag("/", method: "get") do %>
+  <%= label_tag(:collection_id, "Enter collection id") %>
+  <%= text_field_tag(:collection_id) %>
+  <%= submit_tag("Search", data: { turbo_stream: true }) %>
+<% end %>
+<div id="collection-result">
+  
+</div>

@@ -1,0 +1,7 @@
+<%= turbo_stream.append "collection-result" do %>
+  <div id="collection-result">
+    <% collection.each do |item| %>
+      <img src="<%= item.src["medium"] %>" /> 
+    <% end %>
+  </div>
+<% end %>
